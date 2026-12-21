@@ -5,8 +5,11 @@
 [![Platform: Windows x64](https://img.shields.io/badge/Platform-Windows%20x64-brightgreen.svg)]()
 [![Game: Hearts of Iron IV](https://img.shields.io/badge/Game-Hearts%20of%20Iron%20IV%20v1.20.*-orange.svg)]()
 [![Zero File Mutation](https://img.shields.io/badge/Integrity-Zero%20Disk%20Mutation-success.svg)]()
+[![Steam Workshop](https://img.shields.io/badge/Steam%20Workshop-3860364244-1b2838.svg?logo=steam)](https://steamcommunity.com/sharedfiles/filedetails/?id=3860364244)
 
 基于 **REA（Reverse Engineer Anything）** 逆向工程分析实现的《钢铁雄心 IV》（Hearts of Iron IV）多核调度与线程池优化模块。
+
+> **Steam 创意工坊（源码与指引版，不含二进制 DLL）**：[https://steamcommunity.com/sharedfiles/filedetails/?id=3860364244](https://steamcommunity.com/sharedfiles/filedetails/?id=3860364244)
 
 专为现代 **Intel 混合大小核（P-Core / E-Core，12~15 代 / Arrow Lake）** 以及 **AMD 3D V-Cache 双 CCD 处理器** 设计。通过运行时内存挂钩（Hooking）与 Proxy DLL 代理技术，**缓解原版游戏将工作线程死锁在小核/非缓存核心上导致的“掉队者顿挫”与高线程并发拥堵问题**。
 
