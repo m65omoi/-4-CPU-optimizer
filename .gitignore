@@ -5,6 +5,10 @@
 *.pdb
 *.ilk
 
+# Python cache
+__pycache__/
+*.py[cod]
+
 # Visual Studio files
 .vs/
 *.sln
